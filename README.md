@@ -1,17 +1,38 @@
-# expense_tracker
+# Expense Tracker Application
 
-A new Flutter project.
+## About the Project
+The Expense Tracker Application is a mobile application developed using Flutter and Firebase to help users manage and monitor their personal finances. It allows users to record income and expenses, track their financial activities, and view spending patterns through graphical representations.
+
+## Features
+- User registration and login using Firebase Authentication.
+- Dashboard for monitoring financial activities.
+- Add and manage income records.
+- Add and manage expense records.
+- Monthly and yearly financial summaries.
+- Pie chart visualization of income and expenses.
+- User profile management.
+- Firebase integration for storing and retrieving financial records.
+
+## Technologies Used
+- Flutter
+- Dart
+- Firebase Authentication
+- Cloud Firestore
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+1. Clone this repository.
+2. Navigate to the project directory.
+3. Install dependencies:
 
-A few resources to get you started if this is your first Flutter project:
+   ```bash
+   flutter pub get
+   ```
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+4. Configure Firebase for the project.
+5. Run the application:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+   ```bash
+   flutter run
+   ```
+
